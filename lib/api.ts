@@ -1,4 +1,4 @@
-export const apiBase = process.env.NEXT_PUBLIC_HR_API_URL ?? 'http://localhost:3001';
+export const apiBase = process.env.NEXT_PUBLIC_HR_API_URL ?? '';
 
 let csrfToken = '';
 

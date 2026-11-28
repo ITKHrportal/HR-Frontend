@@ -3,8 +3,7 @@ WORKDIR /app
 COPY package.json package-lock.json ./
 RUN npm ci
 COPY . .
-ARG NEXT_PUBLIC_HR_API_URL=
-ENV NEXT_PUBLIC_HR_API_URL=$NEXT_PUBLIC_HR_API_URL
+ENV NEXT_PUBLIC_HR_API_URL="" HR_API_PROXY_URL=http://backend:3001
 RUN npm run build
 
 FROM node:22-bookworm-slim AS runtime
