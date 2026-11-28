@@ -161,9 +161,9 @@ export default function LoginPage() {
     <main className="portal-shell">
       <Script src="https://accounts.google.com/gsi/client" strategy="afterInteractive" onLoad={() => setGoogleReady(true)} />
       <header className="portal-header">
-        <Link className="brand" href="/" aria-label="QuantamSphere home">
+        <Link className="brand" href="/" aria-label="ITKHRportal home">
           <span className="brand-mark"><UserRound size={18} strokeWidth={2.2} /></span>
-          <span>QuantamSphere<span className="brand-ai">AI</span></span>
+          <span>ITKHRportal<span className="brand-ai">AI</span></span>
         </Link>
         <div className="header-meta"><span className="secure-dot" /> Secure HR workspace <span className="meta-divider" /> 2026</div>
       </header>
@@ -209,7 +209,7 @@ export default function LoginPage() {
           ) : (
             <>
               <div className="auth-heading">
-                <p className="eyebrow">WELCOME TO QUANTAMSPHERE</p>
+                <p className="eyebrow">WELCOME TO ITKHRPORTAL</p>
                 <h2 id="auth-title">Sign in to continue</h2>
                 <p className="form-description">Create an account or sign in. Your employee workspace, 2026 payslips, and holiday calendar are created on first sign-in.</p>
               </div>
@@ -270,7 +270,7 @@ export default function LoginPage() {
         </section>
       </section>
 
-      <footer className="portal-footer"><span>QUANTAMSPHERE AI</span><span>Private employee workspace</span><span>Asia/Kolkata · INR</span></footer>
+      <footer className="portal-footer"><span>ITKHRPORTAL AI</span><span>Private employee workspace</span><span>Asia/Kolkata · INR</span></footer>
     </main>
   );
 }

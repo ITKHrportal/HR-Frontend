@@ -3,8 +3,8 @@ import { Providers } from '@/lib/session';
 import './globals.css';
 
 export const metadata: Metadata = {
-  title: 'QuantamSphere AI',
-  description: 'Your private QuantamSphere HR workspace.',
+  title: 'ITKHRportal AI',
+  description: 'Your private ITKHRportal HR workspace.',
 };
 
 export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {

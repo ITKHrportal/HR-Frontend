@@ -28,7 +28,7 @@ export default function PortalLayout({ children }: { children: React.ReactNode }
   return (
     <div className="app-shell">
       <aside className="sidebar">
-        <Link className="brand" href="/dashboard"><span>QuantamSphere<span className="brand-ai">AI</span></span></Link>
+        <Link className="brand" href="/dashboard"><span>ITKHRportal<span className="brand-ai">AI</span></span></Link>
         <nav>
           {NAV.map(({ href, label, icon: Icon }) => (
             <Link key={href} href={href} className={pathname.startsWith(href) ? 'active' : ''}><Icon size={16} /> {label}</Link>
